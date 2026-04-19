@@ -1,6 +1,6 @@
 # Beta Test Instructions
 
-1. Installation and Setup
+### 1. Installation and Setup
 * Verify thesystem installs correctly without any errors.
 * Test creating a new world using the UM5 Module.
 
